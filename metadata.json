@@ -1,0 +1,39 @@
+{
+    "name": "dracut-apg",
+    "version": "RHEL-7.2",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "Dracut initramfs infrastructure with APG patches.",
+    "maintainer": "XCubicArnament",
+    "license": "GPL-2.0-or-later",
+    "tags": [
+        "dracut",
+        "initramfs",
+        "apg"
+    ],
+    "homepage": "https://github.com/dracut-ng/dracut-ng",
+    "dependencies": [
+        "bash",
+        "cpio",
+        "coreutils",
+        "diffutils",
+        "findutils",
+        "gawk",
+        "grep",
+        "gzip",
+        "kmod",
+        "sed",
+        "systemd",
+        "tar",
+        "util-linux"
+    ],
+    "conflicts": [],
+    "provides": [
+        "dracut",
+        "mkinitrd"
+    ],
+    "replaces": [],
+    "conf": [
+        "/etc/dracut.conf"
+    ]
+}
